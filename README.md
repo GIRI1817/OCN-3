@@ -37,6 +37,7 @@ The system is *instrumented* with:
    - Note changes in received power and BER display (eye diagram, Q factor, BER) with fiber length.
 ---
 ## Result
+<img width="1175" height="873" alt="WhatsApp Image 2026-12-03 at 13 51 48" src="https://github.com/user-attachments/assets/24b36c22-2b50-49da-acce-1840726c7e34" />
 
 ---
 
