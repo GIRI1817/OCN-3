@@ -38,6 +38,7 @@ The system is *instrumented* with:
 ---
 ## Result
 <img width="1175" height="873" alt="WhatsApp Image 2026-12-03 at 13 51 48" src="https://github.com/user-attachments/assets/24b36c22-2b50-49da-acce-1840726c7e34" />
+<img width="1442" height="656" alt="image" src="https://github.com/user-attachments/assets/6db38e73-d6c8-41e0-8ff0-8f4be3671f40" />
 
 ---
 
